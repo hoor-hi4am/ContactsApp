@@ -1,0 +1,128 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="@color/dark_blue">
+
+    <LinearLayout
+        android:id="@+id/contactInfoLayout"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+
+        <ImageView
+            android:id="@+id/contactImage"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/image"
+            android:layout_marginEnd="16dp"
+            android:scaleType="centerCrop" />
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/usernameText"
+                android:text="User Name"
+                style="@style/BodySmallText"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="8dp"
+                android:background="@color/gold"/>
+
+            <TextView
+                android:id="@+id/emailText"
+                android:text="example@email.com"
+                style="@style/BodySmallText"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="8dp"
+                android:background="@color/gold"/>
+
+            <TextView
+                android:id="@+id/phoneText"
+                android:text="+200000000000"
+                style="@style/BodySmallText"
+                android:textSize="16sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </LinearLayout>
+
+
+
+    <EditText
+        android:id="@+id/usernameEdit"
+        android:hint="Enter User Name"
+        android:textColorHint="@color/lightCyan"
+        android:textColor="@color/lightCyan"
+        android:background="@drawable/edittext_border"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"
+        android:imeOptions="actionDone"
+        android:inputType="text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/emailEdit"
+        android:hint="Enter User Email"
+        android:textColorHint="@color/lightCyan"
+        android:textColor="@color/lightCyan"
+        android:background="@drawable/edittext_border"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"
+        android:imeOptions="actionDone"
+        android:inputType="text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/phoneEdit"
+        android:hint="Enter User Phone"
+        android:textColorHint="@color/lightCyan"
+        android:textColor="@color/lightCyan"
+        android:background="@drawable/edittext_border"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"
+        android:imeOptions="actionDone"
+        android:inputType="phone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/enterUserBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enter user"
+        android:textSize="20sp"
+        android:backgroundTint="@color/gold"
+        android:textColor="@color/dark_blue"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"
+        app:cornerRadius="10dp"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/contactsRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/animation"
+        app:layout_constraintBottom_toTopOf="@id/add_contact_icon"/>
+
+</LinearLayout>
